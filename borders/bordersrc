@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Colors and size from hypr/modules/look.lua
+
+options=(
+	style=round # macOS rounds the windows themselves, square leaves gaps in the corners
+	width=4.0   # only the outer half is visible, so this is border_size = 2
+	hidpi=on
+	active_color=0xffebdbb2
+	inactive_color=0xff272727
+)
+
+borders "${options[@]}"
