@@ -70,3 +70,8 @@ save_to_clipboard = true
 
 [env]
 TERM = "xterm-256color"
+
+[keyboard]
+bindings = [
+	{ key = "Space", mods = "Control", action = "ToggleViMode" },
+]
